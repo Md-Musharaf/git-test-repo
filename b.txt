@@ -1,3 +1,10 @@
 This is file 2
 
 new line added
+
+
+1st feature added
+
+
+
+2nd feature added
